@@ -1,0 +1,85 @@
+name: Build Windows 64-bit
+
+on:
+  workflow_dispatch:  # Permite rodar manualmente pela aba Actions
+  push:
+    branches: [main, master]
+    paths:
+      - 'Assets/**'
+      - 'ProjectSettings/**'
+      - '.github/workflows/build-windows.yml'
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  build-windows:
+    name: Build Windows 64-bit
+    runs-on: windows-latest
+    timeout-minutes: 30
+
+    env:
+      UNITY_VERSION: 6000.0.25f1  # Unity 6 LTS (ajuste se precisar 2022.3)
+      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}  # Configure no repo Settings > Secrets
+
+    steps:
+      # 1. Checkout do código
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true  # Importante se tiver assets grandes
+
+      # 2. Cache do Unity (acelera builds subsequentes)
+      - name: Cache Unity packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            Library
+            Packages
+          key: unity-${{ runner.os }}-${{ hashFiles('Packages/manifest.json', 'Packages/packages-lock.json') }}
+          restore-keys: |
+            unity-${{ runner.os }}-
+
+      # 3. Instalar Unity via GameCI (mais rápido que installer oficial)
+      - name: Install Unity
+        uses: game-ci/unity-installer@v4
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          cacheKey: unity-${{ runner.os }}-${{ hashFiles('Packages/manifest.json') }}
+
+      # 4. Verificar licença Unity (grátis para Personal < $200k revenue)
+      - name: Activate Unity License
+        if: env.UNITY_LICENSE != ''
+        uses: game-ci/unity-activate@v3
+        with:
+          license: ${{ env.UNITY_LICENSE }}
+
+      # 5. Build do projeto (roda CIBuildSetup.RunCIBuild)
+      - name: Build Windows 64-bit
+        uses: game-ci/unity-builder@v4
+        with:
+          unityVersion: ${{ env.UNITY_VERSION }}
+          targetPlatform: StandaloneWindows64
+          buildMethod: CIBuildSetup.RunCIBuild
+          buildPath: Builds/JesusOpenWorld_Windows64
+          customParameters: -batchmode -nographics -quit
+
+      # 6. Upload do artefato (.exe + pasta Data)
+      - name: Upload Windows Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: JesusOpenWorld-Windows64
+          path: Builds/JesusOpenWorld_Windows64/
+          retention-days: 30
+          compression-level: 6
+
+      # 7. Criar release automaticamente se for tag (opcional)
+      - name: Create Release (on tag)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: Builds/JesusOpenWorld_Windows64/**/*
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
