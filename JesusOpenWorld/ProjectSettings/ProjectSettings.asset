@@ -1,0 +1,303 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+ProjectSettings:
+  productName: Jesus Open World
+  companyName: DefaultProject
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  macAppStoreCategory: public.app-category.games
+  macOSUniversalArchitecture: 1
+  macOSBuildNumber:
+  macOSURLTypes: []
+  useMacAppStoreValidation: 0
+  macOSRequireNotarization: 1
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  icons: []
+  iconSizes: []
+  splashScreenBackgroundColor: {r: 0.15686275, g: 0.15686275, b: 0.15686275, a: 1}
+  showUnitySplashScreen: 1
+  showUnitySplashLogo: 1
+  unitySplashLogoStyle: 0
+  androidSplashScreenScale: 0
+  androidSplashScreenBackgroundColor: {r: 0.15686275, g: 0.15686275, b: 0.15686275, a: 1}
+  androidShowUnitySplashScreen: 1
+  androidUnitySplashLogoStyle: 0
+  defaultInterfaceOrientation: 3
+  allowedInterfaceOrientations: 3
+  useOSAutorotation: 1
+  useAnimatedAutorotation: 1
+  enabledVRDevices: []
+  graphicsAPIs: [10, 16, 33]
+  colorSpace: 1
+  metalEditorSupport: 1
+  metalRequiresDepth24Stencil8: 1
+  mobileMTRendering: 1
+  metalFramebufferOnly: 0
+  requiresFullscreenSafeArea: 0
+  renderOverNativeUI: 0
+  requiresPersistentOrientation: 0
+  hideHomeButton: 0
+  submitAnalytics: 1
+  usePlayerLog: 1
+  bakeCollisionMeshes: 0
+  forceSingleInstance: 0
+  resizableWindow: 1
+  useMacAppStoreValidation: 0
+  macOSFullscreenMode: 1
+  targetPixelDensity: 30
+  resolutionScalingMode: 0
+  renderOutsideSafeArea: 0
+  useHDRDisplay: 0
+  supportsDepthAndStencil: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  targetIOSGraphicsAPIs: [17, 10]
+  appleDeveloperTeamID:
+  iOSManualSigningProvisioningProfileID:
+  iOSManualSigningProvisioningProfileType: 0
+  iOSRequireARKit: 0
+  iOSURLTypes: []
+  iOSBackgroundModes: 0
+  iOSRequiresPersistentWiFi: 0
+  iOSStatusBarStyle: 0
+  iOSLaunchScreenType: 0
+  iOSLaunchScreenPortrait: {fileID: 0}
+  iOSLaunchScreenLandscape: {fileID: 0}
+  iOSLaunchScreenBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+  iOSLaunchScreenLogo: {fileID: 0}
+  iOSLaunchScreenLogoWidth: 200
+  iOSLaunchScreenLogoHeight: 200
+  iOSLaunchScreenCustomStoryboardPath:
+  tvOSManualSigningProvisioningProfileID:
+  tvOSManualSigningProvisioningProfileType: 0
+  tvOSRequireExtendedGameController: 0
+  tvOSURLTypes: []
+  androidBundleVersionCode: 1
+  androidMinSdkVersion: 22
+  androidTargetSdkVersion: 34
+  androidTargetArchitectures: 2
+  androidPreferredInstallLocation: 1
+  androidSupportedScreenSizes: 15
+  androidMaxAspectRatio: 0
+  androidIsGame: 1
+  androidTVCompatibility: 0
+  androidEnableTango: 0
+  androidEnableVulkan: 1
+  androidGraphicsAPIs: [17, 10]
+  androidUseLegacyColorSpace: 0
+  androidResizableWindow: 0
+  androidBanner: {fileID: 0}
+  androidAdaptiveIconForeground: {fileID: 0}
+  androidAdaptiveIconBackground: {fileID: 0}
+  androidAdaptiveIconMonochrome: {fileID: 0}
+  androidUseCustomKeystore: 0
+  androidCustomKeystore:
+  androidCustomKeystorePass:
+  androidCustomKeyalias:
+  androidCustomKeyaliasPass:
+  androidCustomKeyStoreType: 0
+  androidKeyStoreType: 0
+  androidKeyStorePath:
+  androidKeyStorePass:
+  androidKeyalias:
+  androidKeyaliasPass:
+  androidMinifyDebug: 0
+  androidMinifyRelease: 0
+  androidMinifyWithR8: 1
+  androidProguardUserFile:
+  androidProguardFiles: []
+  androidEnableBundle: 1
+  androidBundleVersionCode: 1
+  androidVersionName: 1.0
+  androidBundleFormat: 0
+  androidBuildType: 0
+  androidSplits: 0
+  androidImmediateModeGPU: 0
+  androidInputSystemBackend: 1
+  androidSwapChainSize: 3
+  androidNumberOfCPUCores: 0
+  androidTargetArchitectures: 2
+  androidSupportedScreenSizes: 15
+  androidEnableTango: 0
+  androidEnableVulkan: 1
+  androidGraphicsAPIs: [17, 10]
+  androidUseLegacyColorSpace: 0
+  androidResizableWindow: 0
+  androidBanner: {fileID: 0}
+  androidAdaptiveIconForeground: {fileID: 0}
+  androidAdaptiveIconBackground: {fileID: 0}
+  androidAdaptiveIconMonochrome: {fileID: 0}
+  androidUseCustomKeystore: 0
+  androidCustomKeystore:
+  androidCustomKeystorePass:
+  androidCustomKeyalias:
+  androidCustomKeyaliasPass:
+  androidCustomKeyStoreType: 0
+  androidKeyStoreType: 0
+  androidKeyStorePath:
+  androidKeyStorePass:
+  androidKeyalias:
+  androidKeyaliasPass:
+  androidMinifyDebug: 0
+  androidMinifyRelease: 0
+  androidMinifyWithR8: 1
+  androidProguardUserFile:
+  androidProguardFiles: []
+  androidEnableBundle: 1
+  androidBundleVersionCode: 1
+  androidVersionName: 1.0
+  androidBundleFormat: 0
+  androidBuildType: 0
+  androidSplits: 0
+  androidImmediateModeGPU: 0
+  androidInputSystemBackend: 1
+  androidSwapChainSize: 3
+  androidNumberOfCPUCores: 0
+  xboxOneDeploymentTarget: 1
+  xboxOneTitleId:
+  xboxOneDescription:
+  xboxOneLanguages: []
+  xboxOneCapabilites: []
+  xboxOneProductId:
+  xboxOneSandboxId:
+  xboxOneVisibility: 0
+  xboxSeriesDeploymentTarget: 1
+  xboxSeriesTitleId:
+  xboxSeriesDescription:
+  xboxSeriesLanguages: []
+  xboxSeriesCapabilites: []
+  xboxSeriesProductId:
+  xboxSeriesSandboxId:
+  xboxSeriesVisibility: 0
+  ps4ContentId:
+  ps4Category: 0
+  ps4MasterVersion: 1.00
+  ps4AppVersion: 1.00
+  ps4AppType: 0
+  ps4ParamSfx: 0
+  ps4NpTitleId:
+  ps4NpTitleSecret:
+  ps4NpEnvironment: 0
+  ps4RemotePlayKey: 0
+  ps4RemotePlayKeyId: 0
+  ps4EnterButtonAssignment: 0
+  ps4Resolution: 0
+  ps4VideoRecordingFeatures: 0
+  ps4NumberOfProcesses: 1
+  ps4CpuUsage: 0
+  ps4MemoryUsage: 0
+  ps5ContentId:
+  ps5Category: 0
+  ps5MasterVersion: 1.00
+  ps5AppVersion: 1.00
+  ps5AppType: 0
+  ps5ParamSfx: 0
+  ps5NpTitleId:
+  ps5NpTitleSecret:
+  ps5NpEnvironment: 0
+  ps5RemotePlayKey: 0
+  ps5RemotePlayKeyId: 0
+  ps5EnterButtonAssignment: 0
+  ps5Resolution: 0
+  ps5VideoRecordingFeatures: 0
+  ps5NumberOfProcesses: 1
+  ps5CpuUsage: 0
+  ps5MemoryUsage: 0
+  switchApplicationId:
+  switchTitleName:
+  switchPublisher:
+  switchMakerName:
+  switchGameVersion: 1
+  switchReleaseVersion: 0
+  switchTouchUsage: 1
+  switchSupportedLanguages: []
+  switchRatingAge: 0
+  switchRatingSystem: 0
+  switchHasDemo: 0
+  switchLogo: {fileID: 0}
+  switchSmallIcon: {fileID: 0}
+  switchLargeIcon: {fileID: 0}
+  switchStartupIcon: {fileID: 0}
+  switchNsoType: 0
+  switchNsoVersion: 0
+  switchLocalCommunicationIds: []
+  switchParentalControl: 0
+  switchReleaseDate:
+  switchDisplayVersion: 1.0
+  switchAccessibleUrl:
+  switchLegalInformationUrl:
+  switchMainThreadCpu: 0
+  switchTouchUsage: 1
+  switchSupportedLanguages: []
+  switchRatingAge: 0
+  switchRatingSystem: 0
+  switchHasDemo: 0
+  switchLogo: {fileID: 0}
+  switchSmallIcon: {fileID: 0}
+  switchLargeIcon: {fileID: 0}
+  switchStartupIcon: {fileID: 0}
+  switchNsoType: 0
+  switchNsoVersion: 0
+  switchLocalCommunicationIds: []
+  switchParentalControl: 0
+  switchReleaseDate:
+  switchDisplayVersion: 1.0
+  switchAccessibleUrl:
+  switchLegalInformationUrl:
+  switchMainThreadCpu: 0
+  gamepadSupport: 1
+  gamepadSupportEnabled: 1
+  xrManagementSettings: {fileID: 0}
+  activeInputHandling: 2
+  legacyClampBlendShapeWeights: 0
+  legacyParticleSystemTrailModules: 0
+  legacyPhysicsQueriesDoNotHitBackfaces: 0
+  legacyContactOffsetCalculation: 0
+  legacyContactGeneration: 0
+  legacyMeshImportBonesPerVertex: 0
+  legacyAnimationClipPlayable: 0
+  legacyAnimationCurveEvaluation: 0
+  legacyAudioSampleRateSettings: 0
+  legacyAudioDSPBufferSize: 0
+  legacyAudioSpeakerMode: 0
+  legacyBuildTargetGraphicsAPIs: 0
+  legacyClothMaxDistance: 0
+  legacyDefaultMinMaxFilter: 0
+  legacyEnableClothSelfCollision: 0
+  legacyEnableClothTwoWayCollision: 0
+  legacyFlipUVs: 0
+  legacyImportBlendShapeNormals: 0
+  legacyKeepMeshDataInScene: 0
+  legacyLightmapEncodingQuality: 0
+  legacyLightmapParameters: 0
+  legacyLineRendererUseWorldSpace: 0
+  legacyMeshImportBlendShapeNormals: 0
+  legacyNavMeshTileSize: 0
+  legacyNavMeshVoxelSize: 0
+  legacyParticleSystemScalingMode: 0
+  legacyPhysicsSleepThreshold: 0
+  legacyRenderPipeline: 0
+  legacyShaderWarmup: 0
+  legacySkinnedMeshRendererLocalBounds: 0
+  legacySortingLayerSortingOrder: 0
+  legacySpritePackerMode: 0
+  legacyTerrainHeightmapResolution: 0
+  legacyTerrainResolution: 0
+  legacyTextureImportSettings: 0
+  legacyTrailRendererUseWorldSpace: 0
+  legacyUIWidgetRaycastTarget: 0
+  legacyUseLegacyMeshImport: 0
+  legacyUseLegacyParticleSystem: 0
+  legacyUseLegacyPhysics: 0
+  legacyUseLegacyRendering: 0
+  legacyUseLegacyShaders: 0
+  legacyUseLegacyTerrain: 0
+  legacyUseLegacyUI: 0
+  legacyVertexChannelLimit: 0
+  legacyVideoPlayerTargetTexture: 0
+  legacyVRDevices: 0
+  legacyWindZoneLegacyMode: 0

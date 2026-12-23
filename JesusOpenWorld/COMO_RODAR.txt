@@ -1,0 +1,101 @@
+JESUS OPEN WORLD - PROTÓTIPO JOGÁVEL
+====================================
+
+REQUISITOS:
+- Unity 2022.3 LTS ou 6000 LTS (recomendado 6000)
+- Windows 10/11
+- 8GB+ RAM
+- GPU com suporte a DirectX 11/12
+
+INSTALAÇÃO:
+1. Instale o Unity Hub (https://unity.com/download)
+2. No Unity Hub, instale o Editor 6000.0 LTS (ou 2022.3 LTS)
+   - Módulos necessários: Windows Build Support (IL2CPP)
+3. Clone/extraia este projeto para uma pasta
+
+ABRINDO O PROJETO:
+1. Abra o Unity Hub
+2. Clique em "Add project" (ou "Open")
+3. Selecione a pasta "JesusOpenWorld"
+4. Clique no projeto para abrir (pode demorar na primeira vez)
+
+CONFIGURAÇÃO INICIAL (FAZER UMA VEZ):
+1. No menu superior: Tools > Jesus Open World > Full Setup
+   - Isso cria Tags, Layers e explica o Input System
+2. Crie um Input Actions asset:
+   - Right-click na pasta Assets > Create > Input Actions
+   - Nome: "PlayerControls"
+   - Abra e crie Action Map "Player" com as bindings:
+     * Move (Vector2): WASD / Left Stick
+     * Look (Vector2): Mouse Delta / Right Stick
+     * Jump (Button): Space / Gamepad A
+     * Run (Button): Left Shift / Left Trigger
+     * Crouch (Button): Left Ctrl / B
+     * Attack (Button): Left Click / Right Trigger
+     * AltAttack (Button): Right Click / Left Bumper
+     * Telekinesis (Button): Q / Right Bumper
+     * Interact (Button): E / Y
+     * Miracle (Button): M / DPad Up
+     * Resurrect (Button): R / DPad Down
+     * Inventory (Button): Tab / Start
+     * Weapon1-5 (Button): 1-5 / DPad Left/Right
+   - Generate C# Class (marque "Generate C# Class")
+3. Adicione o componente SceneSetup a um GameObject vazio na cena
+   - GameObject > Create Empty > nome "SceneSetup"
+   - Add Component > SceneSetup
+   - No Inspector, clique "Setup Scene"
+4. Salve a cena como "MainScene" em Assets/Scenes/
+
+RODANDO NO EDITOR:
+- Pressione Play no Editor
+- Controles: WASD, Shift (correr), Espaço (pular), Mouse (olhar)
+- Click Esquerdo: Soco/Chute
+- Click Direito: Rajada de energia
+- Q: Telecinese (segure em inimigo)
+- E: Interagir/Comprar (perto do cubo dourado)
+- M: Milagre (imortalidade 5s - 10 bênçãos)
+- R: Ressuscitar (quando morto - 20 bênçãos)
+- Tab: Inventário/Loja
+- 1-5: Trocar arma
+- F5: Save rápido / F9: Load rápido
+
+GERANDO O .EXE (BUILD):
+1. No menu: Tools > Jesus Open World > Build Windows 64-bit
+2. Aguarde o build terminar (pode levar alguns minutos)
+3. O executável estará em: Builds/JesusOpenWorld_Windows64/JesusOpenWorld.exe
+4. Zip a pasta "JesusOpenWorld_Windows64" inteira para distribuir
+
+ESTRUTURA DO PROJETO:
+Assets/
+├── Scripts/
+│   ├── Player/         # Controller, Combat, Health, Tunic, Miracles
+│   ├── Enemies/        # Health, AI, Projectiles
+│   ├── Systems/        # Blessings, Shop, Accessories, Save, GameManager, SceneSetup
+│   ├── Items/          # Weapons, BlessingPickup, EnergyBlast, Chest
+│   └── UI/             # UIManager, MainMenu
+├── Editor/             # BuildScript, InputSetup
+├── Prefabs/            # Gerados automaticamente pelo SceneSetup
+├── Scenes/             # MainScene.unity (criada pelo SceneSetup)
+├── Materials/          # Materiais procedurais
+└── Models/             # Coloque seus modelos 3D aqui
+
+PERSONALIZAÇÃO:
+- Substitua primitivos por modelos 3D em Assets/Models/
+- Arraste para os prefabs em Assets/Prefabs/
+- Ajuste stats no Inspector dos scripts
+- Adicione animações no Animator
+- Sons em Assets/Audio/
+
+BUGS CONHECIDOS:
+- Animações são placeholders (rotação/escala)
+- NavMesh precisa rebake se mover objetos estáticos
+- Sem som (adicione AudioClips nos inspectors)
+- Partículas básicas
+- Input System novo precisa do .inputactions configurado
+
+SUPORTE:
+- Leia o README.txt na raiz do projeto
+- Console do Unity mostra logs de debug
+- Tecla F1 no jogo mostra controles (se implementado)
+
+DIVIRTA-SE! 🕊️⚔️
